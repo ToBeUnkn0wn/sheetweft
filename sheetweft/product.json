@@ -1,0 +1,1 @@
+{"slug":"sheetweft","title":"SheetWeft · Print multiple cards per sheet with aligned backs","description":"Place PDFs or images on Letter, A4 or custom sheets. Match the backs, add crop marks, calibrate duplex alignment and export a PDF on your device.","entries":{"pdf-read":"lib/thumbnails.ts","pdf-renderer":"lib/pdf-renderer.ts","engine":"lib/engine.ts"}}

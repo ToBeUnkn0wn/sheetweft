@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="144" viewBox="0 0 252 144">
+<rect x="0" y="0" width="252" height="144" fill="#ffe586"/>
+<text x="14" y="21" font-size="7.8" font-family="Arial,sans-serif" font-weight="bold" fill="#152758">FIELD  STUDIES</text>
+<text x="210" y="21" font-size="7.4" font-family="Arial,sans-serif" font-weight="bold" fill="#152758">04  /  05</text>
+<rect x="14" y="30" width="224" height="0.6" fill="#152758"/>
+<text x="14" y="65" font-size="26" font-family="Georgia,Times New Roman,serif" font-weight="bold" fill="#152758">Flax</text>
+<text x="15" y="80" font-size="7.5" font-family="Arial,sans-serif" font-weight="bold" fill="#152758">COLLECTION  NO.  04</text>
+<rect x="15" y="101" width="145" height="0.5" fill="#152758"/>
+<rect x="15" y="120" width="145" height="0.5" fill="#152758"/>
+<path d="M 204.00 85.00 C 212.64 97.91 219.26 108.66 207.46 115.21 C 203.66 117.80 192.01 112.32 193.05 108.74 C 191.84 102.98 200.48 93.62 204.00 85.00 Z" fill="#2836a3"/>
+<path d="M 204.00 85.00 C 197.13 97.72 191.23 107.69 182.21 96.56 C 178.94 93.11 179.12 79.02 182.20 79.23 C 186.17 76.43 196.24 83.40 204.00 85.00 Z" fill="#3d56d5"/>
+<path d="M 204.00 85.00 C 189.20 80.59 177.38 76.56 184.05 64.10 C 185.92 59.73 199.20 56.56 200.30 59.95 C 204.58 63.59 202.25 76.19 204.00 85.00 Z" fill="#3d56d5"/>
+<path d="M 204.00 85.00 C 204.62 70.85 205.54 59.37 217.72 60.80 C 221.89 60.91 227.49 71.17 224.80 73.26 C 222.59 78.17 211.22 80.49 204.00 85.00 Z" fill="#3d56d5"/>
+<path d="M 204.00 85.00 C 216.65 81.23 227.01 78.57 229.09 89.98 C 230.14 93.77 222.63 101.95 220.05 100.16 C 215.12 99.67 209.95 90.13 204.00 85.00 Z" fill="#2836a3"/>
+<circle cx="204" cy="85" r="6.2" fill="#ebefff"/>
+<circle cx="208.96" cy="85" r="0.5146" fill="#152758"/>
+<circle cx="208.29548600277082" cy="87.48" r="0.5146" fill="#152758"/>
+<circle cx="206.48" cy="89.29548600277082" r="0.5146" fill="#152758"/>
+<circle cx="204" cy="89.96" r="0.5146" fill="#152758"/>
+<circle cx="201.52" cy="89.29548600277082" r="0.5146" fill="#152758"/>
+<circle cx="199.70451399722918" cy="87.48" r="0.5146" fill="#152758"/>
+<circle cx="199.04" cy="85" r="0.5146" fill="#152758"/>
+<circle cx="199.70451399722918" cy="82.52" r="0.5146" fill="#152758"/>
+<circle cx="201.52" cy="80.70451399722918" r="0.5146" fill="#152758"/>
+<circle cx="204" cy="80.04" r="0.5146" fill="#152758"/>
+<circle cx="206.48" cy="80.70451399722918" r="0.5146" fill="#152758"/>
+<circle cx="208.29548600277082" cy="82.52" r="0.5146" fill="#152758"/>
+</svg>

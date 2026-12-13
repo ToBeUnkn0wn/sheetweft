@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="144" viewBox="0 0 252 144">
+<rect x="0" y="0" width="252" height="144" fill="#fff0d0"/>
+<text x="14" y="21" font-size="7.8" font-family="Arial,sans-serif" font-weight="bold" fill="#173e2b">FIELD  STUDIES</text>
+<text x="210" y="21" font-size="7.4" font-family="Arial,sans-serif" font-weight="bold" fill="#173e2b">01  /  05</text>
+<rect x="14" y="30" width="224" height="0.6" fill="#173e2b"/>
+<text x="14" y="65" font-size="26" font-family="Georgia,Times New Roman,serif" font-weight="bold" fill="#173e2b">Poppy</text>
+<text x="15" y="80" font-size="7.5" font-family="Arial,sans-serif" font-weight="bold" fill="#173e2b">COLLECTION  NO.  01</text>
+<rect x="15" y="101" width="145" height="0.5" fill="#173e2b"/>
+<rect x="15" y="120" width="145" height="0.5" fill="#173e2b"/>
+<path d="M 204.00 85.00 C 216.64 75.10 227.17 67.49 234.09 80.18 C 236.80 84.24 231.68 97.18 228.07 96.17 C 222.35 97.69 212.73 88.55 204.00 85.00 Z" fill="#d12c18"/>
+<path d="M 204.00 85.00 C 218.84 88.14 230.58 91.11 220.83 103.15 C 217.90 107.35 203.07 111.17 202.63 108.08 C 198.83 104.98 203.99 93.09 204.00 85.00 Z" fill="#f43e17"/>
+<path d="M 204.00 85.00 C 207.29 100.70 209.43 113.44 194.28 112.25 C 189.20 112.27 179.51 101.09 182.17 98.68 C 183.45 93.18 196.55 90.23 204.00 85.00 Z" fill="#f43e17"/>
+<path d="M 204.00 85.00 C 192.46 93.97 182.85 100.87 176.54 89.37 C 174.06 85.69 178.73 73.96 182.03 74.88 C 187.25 73.50 196.04 81.78 204.00 85.00 Z" fill="#f43e17"/>
+<path d="M 204.00 85.00 C 191.28 80.12 181.16 75.77 187.78 65.26 C 189.69 61.53 201.54 59.64 202.29 62.70 C 205.83 66.19 203.01 77.13 204.00 85.00 Z" fill="#d12c18"/>
+<path d="M 204.00 85.00 C 201.67 68.90 200.28 55.81 214.96 56.21 C 219.90 55.90 228.72 66.96 226.00 69.61 C 224.45 75.39 211.54 79.17 204.00 85.00 Z" fill="#f43e17"/>
+<circle cx="204" cy="85" r="6.2" fill="#1d2617"/>
+<circle cx="208.96" cy="85" r="0.5146" fill="#173e2b"/>
+<circle cx="208.29548600277082" cy="87.48" r="0.5146" fill="#173e2b"/>
+<circle cx="206.48" cy="89.29548600277082" r="0.5146" fill="#173e2b"/>
+<circle cx="204" cy="89.96" r="0.5146" fill="#173e2b"/>
+<circle cx="201.52" cy="89.29548600277082" r="0.5146" fill="#173e2b"/>
+<circle cx="199.70451399722918" cy="87.48" r="0.5146" fill="#173e2b"/>
+<circle cx="199.04" cy="85" r="0.5146" fill="#173e2b"/>
+<circle cx="199.70451399722918" cy="82.52" r="0.5146" fill="#173e2b"/>
+<circle cx="201.52" cy="80.70451399722918" r="0.5146" fill="#173e2b"/>
+<circle cx="204" cy="80.04" r="0.5146" fill="#173e2b"/>
+<circle cx="206.48" cy="80.70451399722918" r="0.5146" fill="#173e2b"/>
+<circle cx="208.29548600277082" cy="82.52" r="0.5146" fill="#173e2b"/>
+</svg>
